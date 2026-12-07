@@ -1,9 +1,11 @@
 # About me
 
-* 25 yo;
+* 26 yo;
 * Bachelor's & Master's degree from Lobachevsky State University;
-* Junior Data engineer in SberTech;
-* My stack: Oracle PL/SQL, Greenplum/PostgreSQL PL/pgSQL, ETL, Python, bash, docker.
+* Data Engineer in SberTech;
+* My stack: Python, PL/pgSQL, bash, docker
+* DBs: Oracle, Greenplum, ClickHouse, PostgreSQL
+* ETL: Apache AirFlow, Apache NiFi, SberETL
 
 # My stats
 [![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=kuznetsov-ns)](https://github.com/anuraghazra/github-readme-stats)
